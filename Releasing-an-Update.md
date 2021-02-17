@@ -11,3 +11,7 @@ Replacing the following binaries with those you have just built. They will be ma
 ### Prepare Jitpack release
 
 Add these same files to our cloud hosting provider and update the *jitpack.sh* script. Update the README. Tag a new release and request it on Jitpack. Jitpack will build the AAR and make it available to later gradle requests.
+
+~
+
+Last Updated: 02/17/2021
